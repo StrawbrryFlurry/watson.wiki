@@ -1,0 +1,19 @@
+- Dependency Injection
+- Module Abstraction
+- Module provicers for receiver
+- Support for importing / exporting modules
+- Decorators:
+  - Commands
+  - Events
+  - Modules
+  - Providers
+  - Receiver
+  - Injecting base application components (client..)
+  - Roles
+- Support multiple instances
+- Additions:
+  - Multi Step command
+  - Reaction Support
+  - Menu Support
+- Predefined Services
+- \*Integration with NestJS
